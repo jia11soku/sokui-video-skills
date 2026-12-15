@@ -1,0 +1,5 @@
+name: "sokui_video_pipeline"
+title: "视频制作流水线"
+description: "Plan, generate, quality check and finish AI and product videos. Use for every video related task for this user."
+category: "Work and knowledge"
+include_in_prompt: true
